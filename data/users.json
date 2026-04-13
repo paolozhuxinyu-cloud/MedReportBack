@@ -1,0 +1,18 @@
+[
+  {
+    "id": "u1-mario-rossi-0000-000000000001",
+    "email": "mario.rossi@medreports.it",
+    "password": "$2b$10$29IpNTTuCPhlIZLau9ojKOmZV7sYEjgeLHBd2sppTQ8duO3UacGAW",
+    "firstName": "Mario",
+    "lastName": "Rossi",
+    "role": "Doctor"
+  },
+  {
+    "id": "u2-giulia-bianchi-000-000000000002",
+    "email": "giulia.bianchi@medreports.it",
+    "password": "$2b$10$29IpNTTuCPhlIZLau9ojKOmZV7sYEjgeLHBd2sppTQ8duO3UacGAW",
+    "firstName": "Giulia",
+    "lastName": "Bianchi",
+    "role": "Doctor"
+  }
+]
